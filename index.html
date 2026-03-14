@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <h1 id="title"></h1>
+
+<div id="home">
+<button onclick="startSetup()" id="startBtn"></button>
+<button onclick="toggleLang()">TH / EN</button>
+<button onclick="showHelp()" id="helpBtn"></button>
+</div>
+
+<div id="help" class="hidden">
+<p id="helpText"></p>
+<button onclick="goHome()">Back</button>
+</div>
+
+<div id="setup" class="hidden">
+<h2>Select Players</h2>
+<button onclick="setPlayers(3)">3</button>
+<button onclick="setPlayers(4)">4</button>
+<button onclick="setPlayers(5)">5</button>
+<button onclick="setPlayers(6)">6</button>
+</div>
+
+<div id="alivePanel" class="hidden">
+<h3 id="aliveTitle"></h3>
+<div id="aliveList"></div>
+</div>
+
+<div id="panicPanel" class="hidden">
+<h3 id="panicTitle"></h3>
+<div id="panicMeter"></div>
+</div>
+
+<div id="roleScreen" class="hidden">
+<p>Pass the device to the next player</p>
+
+<h2 id="playerTitle"></h2>
+
+<button onclick="revealRole()" id="revealBtn"></button>
+
+<div id="roleInfo" class="hidden">
+<h3 id="roleText"></h3>
+<p id="hintText"></p>
+</div>
+
+<button onclick="nextPlayer()">Next</button>
+</div>
+
+<div id="discussion" class="hidden">
+<h2 id="mythText"></h2>
+<div id="timer"></div>
+<button onclick="skipDiscussion()">Skip</button>
+</div>
+
+<div id="voteMyth" class="hidden">
+<h2 id="voteTitle"></h2>
+<h3 id="votePlayer"></h3>
+
+<button onclick="voteMyth(true)">TRUE</button>
+<button onclick="voteMyth(false)">FALSE</button>
+</div>
+
+<div id="mythResult" class="hidden">
+<h2 id="mythAnswer"></h2>
+<p id="mythExplain"></p>
+<button onclick="showFact()">Continue</button>
+</div>
+
+<div id="factScreen" class="hidden">
+<p id="factText"></p>
+<button onclick="startSpyVote()">Vote Spy</button>
+</div>
+
+<div id="spyVote" class="hidden">
+<h3 id="spyVotePlayer"></h3>
+<div id="spyButtons"></div>
+</div>
+
+<div id="elimination" class="hidden">
+<h2 id="elimText"></h2>
+<button onclick="continueGame()">Continue</button>
+</div>
+
+<div id="result" class="hidden">
+<h2 id="resultText"></h2>
+<button onclick="resetGame()">New Game</button>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
